@@ -1,0 +1,206 @@
+[
+  {
+    "name": "GET /tasks - List with assignee + workspace filter",
+    "method": "GET",
+    "path": "/tasks",
+    "query_params": {"assignee": "user_test", "workspace": "workspace_1", "limit": "5"},
+    "expected_status": 200
+  },
+  {
+    "name": "GET /tasks - Workspace only (should fail)",
+    "method": "GET",
+    "path": "/tasks",
+    "query_params": {"workspace": "workspace_1", "limit": "2"},
+    "expected_status": 400
+  },
+  {
+    "name": "GET /tasks/{task_gid} - Not found",
+    "method": "GET",
+    "path": "/tasks/nonexistent_task_999999",
+    "expected_status": 404
+  },
+  {
+    "name": "POST /tasks - Missing data wrapper",
+    "method": "POST",
+    "path": "/tasks",
+    "request_body": {"name": "Invalid Task", "workspace": "workspace_1"},
+    "expected_status": 400
+  },
+  {
+    "name": "POST /tasks - Empty data object",
+    "method": "POST",
+    "path": "/tasks",
+    "request_body": {"data": {}},
+    "expected_status": 400
+  },
+  {
+    "name": "PUT /tasks/{task_gid} - Not found",
+    "method": "PUT",
+    "path": "/tasks/nonexistent_task_999999",
+    "request_body": {"data": {"name": "Updated Name"}},
+    "expected_status": 404
+  },
+  {
+    "name": "DELETE /tasks/{task_gid} - Not found",
+    "method": "DELETE",
+    "path": "/tasks/nonexistent_task_999999",
+    "expected_status": 404
+  },
+  {
+    "name": "GET /projects/{project_gid}/tasks - Get tasks for project",
+    "method": "GET",
+    "path": "/projects/project_1/tasks",
+    "query_params": {"limit": "5"},
+    "expected_status": 200
+  },
+  {
+    "name": "GET /sections/{section_gid}/tasks - Get tasks for section",
+    "method": "GET",
+    "path": "/sections/section_1/tasks",
+    "query_params": {"limit": "5"},
+    "expected_status": 200
+  },
+  {
+    "name": "GET /tags/{tag_gid}/tasks - Get tasks for tag",
+    "method": "GET",
+    "path": "/tags/tag_1/tasks",
+    "query_params": {"limit": "5"},
+    "expected_status": 200
+  },
+  {
+    "name": "GET /user_task_lists/{user_task_list_gid}/tasks - Get tasks for user task list",
+    "method": "GET",
+    "path": "/user_task_lists/user_task_list_test/tasks",
+    "query_params": {"limit": "5"},
+    "expected_status": 200
+  },
+  {
+    "name": "GET /workspaces/{workspace_gid}/tasks/search - Search tasks",
+    "method": "GET",
+    "path": "/workspaces/workspace_1/tasks/search",
+    "query_params": {"text": "test", "limit": "5"},
+    "expected_status": 200
+  },
+  {
+    "name": "GET /tasks/{task_gid}/subtasks - Get subtasks (non-existent parent)",
+    "method": "GET",
+    "path": "/tasks/nonexistent_999/subtasks",
+    "expected_status": 200
+  },
+  {
+    "name": "GET /tasks/{task_gid}/dependencies - Get dependencies (non-existent task)",
+    "method": "GET",
+    "path": "/tasks/nonexistent_999/dependencies",
+    "expected_status": 200
+  },
+  {
+    "name": "GET /tasks/{task_gid}/dependents - Get dependents (non-existent task)",
+    "method": "GET",
+    "path": "/tasks/nonexistent_999/dependents",
+    "expected_status": 200
+  },
+  {
+    "name": "GET /tasks/{task_gid}/projects - Get task projects (non-existent task)",
+    "method": "GET",
+    "path": "/tasks/nonexistent_999/projects",
+    "expected_status": 404
+  },
+  {
+    "name": "POST /tasks/{task_gid}/addDependencies - Missing data",
+    "method": "POST",
+    "path": "/tasks/nonexistent_999/addDependencies",
+    "request_body": {"data": {"dependencies": []}},
+    "expected_status": 400
+  },
+  {
+    "name": "POST /tasks/{task_gid}/setParent - Task not found",
+    "method": "POST",
+    "path": "/tasks/nonexistent_999/setParent",
+    "request_body": {"data": {"parent": "parent_1"}},
+    "expected_status": 404
+  },
+  {
+    "name": "GET /projects - List",
+    "method": "GET",
+    "path": "/projects",
+    "query_params": {"limit": "5"},
+    "expected_status": 200
+  },
+  {
+    "name": "GET /projects/{project_gid} - Not found",
+    "method": "GET",
+    "path": "/projects/nonexistent_project_999999",
+    "expected_status": 404
+  },
+  {
+    "name": "POST /projects - Missing data wrapper",
+    "method": "POST",
+    "path": "/projects",
+    "request_body": {"name": "Test Project"},
+    "expected_status": 400
+  },
+  {
+    "name": "GET /workspaces - List",
+    "method": "GET",
+    "path": "/workspaces",
+    "expected_status": 200
+  },
+  {
+    "name": "GET /workspaces/{workspace_gid} - Not found",
+    "method": "GET",
+    "path": "/workspaces/nonexistent_workspace_999999",
+    "expected_status": 404
+  },
+  {
+    "name": "GET /users - List",
+    "method": "GET",
+    "path": "/users",
+    "expected_status": 200
+  },
+  {
+    "name": "GET /users/{user_gid} - Not found",
+    "method": "GET",
+    "path": "/users/nonexistent_user_999999",
+    "expected_status": 404
+  },
+  {
+    "name": "GET /tags - List with workspace",
+    "method": "GET",
+    "path": "/tags",
+    "query_params": {"workspace": "workspace_1", "limit": "5"},
+    "expected_status": 200
+  },
+  {
+    "name": "GET /tags/{tag_gid} - Not found",
+    "method": "GET",
+    "path": "/tags/nonexistent_tag_999999",
+    "expected_status": 404
+  },
+  {
+    "name": "POST /tags - Missing data wrapper",
+    "method": "POST",
+    "path": "/tags",
+    "request_body": {"name": "Test Tag"},
+    "expected_status": 400
+  },
+  {
+    "name": "GET /sections - Missing project param",
+    "method": "GET",
+    "path": "/sections",
+    "expected_status": 400
+  },
+  {
+    "name": "GET /sections - With project param",
+    "method": "GET",
+    "path": "/sections",
+    "query_params": {"project": "project_1"},
+    "expected_status": 200
+  },
+  {
+    "name": "POST /sections - Missing data wrapper",
+    "method": "POST",
+    "path": "/sections",
+    "request_body": {"name": "Test Section"},
+    "expected_status": 400
+  }
+]
