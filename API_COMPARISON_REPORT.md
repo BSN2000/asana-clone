@@ -1,6 +1,6 @@
 # Asana API Parity Comparison Report
 
-**Generated:** Wed Jan 21 18:13:25 IST 2026
+**Generated:** Thu Jan 22 18:00:02 IST 2026
 
 | Local API | Asana API |
 |-----------|-----------|
@@ -19,7 +19,7 @@
 ```json
 {
     "data": {
-        "name": "Parity Test Task 1768999405",
+        "name": "Parity Test Task 1769085002",
         "workspace": "workspace_1",
         "notes": "Created for parity testing"
     }
@@ -30,7 +30,7 @@
 ```json
 {
     "data": {
-        "name": "Parity Test Task 1768999405",
+        "name": "Parity Test Task 1769085002",
         "workspace": "1212886166174467",
         "notes": "Created for parity testing"
     }
@@ -43,16 +43,16 @@
 ```json
 {
     "data": {
-        "gid": "task_1768999405547268179",
+        "gid": "task_1769085002418498792",
         "resource_type": "task",
-        "name": "Parity Test Task 1768999405",
+        "name": "Parity Test Task 1769085002",
         "resource_subtype": "default_task",
         "assignee": null,
         "assignee_status": "",
         "completed": false,
         "completed_at": null,
-        "created_at": "2026-01-21T12:43:25.547304221Z",
-        "modified_at": "2026-01-21T12:43:25.547304221Z",
+        "created_at": "2026-01-22T12:30:02.418504042Z",
+        "modified_at": "2026-01-22T12:30:02.418504042Z",
         "due_at": null,
         "due_on": null,
         "start_at": null,
@@ -86,7 +86,7 @@
 ```json
 {
     "data": {
-        "gid": "1212910688545733",
+        "gid": "1212924467334910",
         "num_likes": 0,
         "num_hearts": 0,
         "workspace": {
@@ -105,9 +105,9 @@
         "actual_time_minutes": 0,
         "assignee": null,
         "notes": "Created for parity testing",
-        "name": "Parity Test Task 1768999405",
-        "modified_at": "2026-01-21T12:43:26.778Z",
-        "created_at": "2026-01-21T12:43:26.586Z",
+        "name": "Parity Test Task 1769085002",
+        "modified_at": "2026-01-22T12:30:03.471Z",
+        "created_at": "2026-01-22T12:30:03.308Z",
         "resource_type": "task",
         "projects": [],
         "memberships": [],
@@ -125,7 +125,7 @@
                 "name": "Basavaprasad Nagur"
             }
         ],
-        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212898603896876/task/1212910688545733"
+        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212898603896876/task/1212924467334910"
     }
 }
 ```
@@ -142,8 +142,8 @@
 
 | API | Endpoint |
 |-----|----------|
-| Local | `http://localhost:8080/tasks/task_1768999405547268179` |
-| Asana | `https://app.asana.com/api/1.0/tasks/1212910688545733` |
+| Local | `http://localhost:8080/tasks/task_1769085002418498792` |
+| Asana | `https://app.asana.com/api/1.0/tasks/1212924467334910` |
 
 ### Responses
 
@@ -151,16 +151,16 @@
 ```json
 {
     "data": {
-        "gid": "task_1768999405547268179",
+        "gid": "task_1769085002418498792",
         "resource_type": "task",
-        "name": "Parity Test Task 1768999405",
+        "name": "Parity Test Task 1769085002",
         "resource_subtype": "default_task",
         "assignee": null,
         "assignee_status": "",
         "completed": false,
         "completed_at": null,
-        "created_at": "2026-01-21T12:43:25.547304Z",
-        "modified_at": "2026-01-21T12:43:25.547304Z",
+        "created_at": "2026-01-22T12:30:02.418504Z",
+        "modified_at": "2026-01-22T12:30:02.418504Z",
         "due_at": null,
         "due_on": null,
         "start_at": null,
@@ -194,13 +194,13 @@
 ```json
 {
     "data": {
-        "gid": "1212910688545733",
+        "gid": "1212924467334910",
         "actual_time_minutes": null,
         "assignee": null,
         "assignee_status": "upcoming",
         "completed": false,
         "completed_at": null,
-        "created_at": "2026-01-21T12:43:26.586Z",
+        "created_at": "2026-01-22T12:30:03.308Z",
         "custom_fields": [],
         "due_at": null,
         "due_on": null,
@@ -216,13 +216,13 @@
         "liked": false,
         "likes": [],
         "memberships": [],
-        "modified_at": "2026-01-21T12:43:26.778Z",
-        "name": "Parity Test Task 1768999405",
+        "modified_at": "2026-01-22T12:30:03.471Z",
+        "name": "Parity Test Task 1769085002",
         "notes": "Created for parity testing",
         "num_hearts": 0,
         "num_likes": 0,
         "parent": null,
-        "permalink_url": "https://app.asana.com/1/1212886166174467/task/1212910688545733",
+        "permalink_url": "https://app.asana.com/1/1212886166174467/task/1212924467334910",
         "projects": [],
         "resource_type": "task",
         "start_at": null,
@@ -368,7 +368,7 @@
 ```json
 {
     "data": {
-        "gid": "task_1768999405547268179",
+        "gid": "task_1769085002418498792",
         "resource_type": "task",
         "name": "Updated Parity Test Task",
         "resource_subtype": "default_task",
@@ -376,8 +376,8 @@
         "assignee_status": "",
         "completed": false,
         "completed_at": null,
-        "created_at": "2026-01-21T12:43:25.547304Z",
-        "modified_at": "2026-01-21T12:43:31.335281Z",
+        "created_at": "2026-01-22T12:30:02.418504Z",
+        "modified_at": "2026-01-22T12:30:06.578144Z",
         "due_at": null,
         "due_on": null,
         "start_at": null,
@@ -411,12 +411,12 @@
 ```json
 {
     "data": {
-        "gid": "1212910688545733",
+        "gid": "1212924467334910",
         "projects": [],
         "memberships": [],
         "resource_type": "task",
-        "created_at": "2026-01-21T12:43:26.586Z",
-        "modified_at": "2026-01-21T12:43:31.893Z",
+        "created_at": "2026-01-22T12:30:03.308Z",
+        "modified_at": "2026-01-22T12:30:07.318Z",
         "name": "Updated Parity Test Task",
         "notes": "Created for parity testing",
         "assignee": null,
@@ -450,7 +450,7 @@
                 "name": "Basavaprasad Nagur"
             }
         ],
-        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212898603896876/task/1212910688545733"
+        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212898603896876/task/1212924467334910"
     }
 }
 ```
@@ -580,7 +580,7 @@
 {
     "data": [
         {
-            "gid": "task_1768999405547268179",
+            "gid": "task_1769085002418498792",
             "resource_type": "task",
             "name": "Updated Parity Test Task",
             "resource_subtype": "default_task"
@@ -617,16 +617,16 @@
 ```json
 {
     "data": {
-        "gid": "task_1768999414806385919",
+        "gid": "task_1769085009828927087",
         "resource_type": "task",
-        "name": "Parity Subtask 1768999405",
+        "name": "Parity Subtask 1769085002",
         "resource_subtype": "default_task",
         "assignee": null,
         "assignee_status": "",
         "completed": false,
         "completed_at": null,
-        "created_at": "2026-01-21T12:43:34.807327Z",
-        "modified_at": "2026-01-21T12:43:34.807327Z",
+        "created_at": "2026-01-22T12:30:09.830223Z",
+        "modified_at": "2026-01-22T12:30:09.830223Z",
         "due_at": null,
         "due_on": null,
         "start_at": null,
@@ -660,7 +660,7 @@
 ```json
 {
     "data": {
-        "gid": "1212910688564964",
+        "gid": "1212909861271665",
         "num_likes": 0,
         "num_hearts": 0,
         "workspace": {
@@ -679,9 +679,9 @@
         "actual_time_minutes": 0,
         "assignee": null,
         "notes": "",
-        "name": "Parity Subtask 1768999405",
-        "modified_at": "2026-01-21T12:43:35.506Z",
-        "created_at": "2026-01-21T12:43:35.344Z",
+        "name": "Parity Subtask 1769085002",
+        "modified_at": "2026-01-22T12:30:10.643Z",
+        "created_at": "2026-01-22T12:30:10.518Z",
         "resource_type": "task",
         "projects": [],
         "memberships": [],
@@ -692,7 +692,7 @@
         "hearted": false,
         "custom_fields": [],
         "parent": {
-            "gid": "1212910688545733",
+            "gid": "1212924467334910",
             "resource_type": "task",
             "name": "Updated Parity Test Task",
             "resource_subtype": "default_task"
@@ -704,7 +704,7 @@
                 "name": "Basavaprasad Nagur"
             }
         ],
-        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212898603896876/task/1212910688564964"
+        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212898603896876/task/1212909861271665"
     }
 }
 ```
@@ -721,8 +721,8 @@
 
 | API | Endpoint |
 |-----|----------|
-| Local | `http://localhost:8080/tasks/task_1768999405547268179/subtasks?limit=5` |
-| Asana | `https://app.asana.com/api/1.0/tasks/1212910688545733/subtasks?limit=5` |
+| Local | `http://localhost:8080/tasks/task_1769085002418498792/subtasks?limit=5` |
+| Asana | `https://app.asana.com/api/1.0/tasks/1212924467334910/subtasks?limit=5` |
 
 ### Responses
 
@@ -731,9 +731,9 @@
 {
     "data": [
         {
-            "gid": "task_1768999414806385919",
+            "gid": "task_1769085009828927087",
             "resource_type": "task",
-            "name": "Parity Subtask 1768999405",
+            "name": "Parity Subtask 1769085002",
             "resource_subtype": "default_task"
         }
     ],
@@ -746,8 +746,8 @@
 {
     "data": [
         {
-            "gid": "1212910688564964",
-            "name": "Parity Subtask 1768999405",
+            "gid": "1212909861271665",
+            "name": "Parity Subtask 1769085002",
             "resource_type": "task",
             "resource_subtype": "default_task"
         }
@@ -798,8 +798,8 @@
 
 | API | Endpoint |
 |-----|----------|
-| Local | `http://localhost:8080/tasks/task_1768999405547268179/dependencies?limit=5` |
-| Asana | `https://app.asana.com/api/1.0/tasks/1212910688545733/dependencies?limit=5` |
+| Local | `http://localhost:8080/tasks/task_1769085002418498792/dependencies?limit=5` |
+| Asana | `https://app.asana.com/api/1.0/tasks/1212924467334910/dependencies?limit=5` |
 
 ### Responses
 
@@ -808,9 +808,9 @@
 {
     "data": [
         {
-            "gid": "task_1768999416483088712",
+            "gid": "task_1769085011772270755",
             "resource_type": "task",
-            "name": "Dependency Task 1768999405",
+            "name": "Dependency Task 1769085002",
             "resource_subtype": "default_task"
         }
     ],
@@ -823,8 +823,8 @@
 {
     "data": [
         {
-            "gid": "1212910687757690",
-            "name": "Dependency Task 1768999405",
+            "gid": "1212924509785708",
+            "name": "Dependency Task 1769085002",
             "resource_type": "task",
             "resource_subtype": "default_task"
         }
@@ -851,8 +851,8 @@
 
 | API | Endpoint |
 |-----|----------|
-| Local | `http://localhost:8080/tasks/task_1768999416483088712/dependents?limit=5` |
-| Asana | `https://app.asana.com/api/1.0/tasks/1212910687757690/dependents?limit=5` |
+| Local | `http://localhost:8080/tasks/task_1769085011772270755/dependents?limit=5` |
+| Asana | `https://app.asana.com/api/1.0/tasks/1212924509785708/dependents?limit=5` |
 
 ### Responses
 
@@ -861,7 +861,7 @@
 {
     "data": [
         {
-            "gid": "task_1768999405547268179",
+            "gid": "task_1769085002418498792",
             "resource_type": "task",
             "name": "Updated Parity Test Task",
             "resource_subtype": "default_task"
@@ -876,7 +876,7 @@
 {
     "data": [
         {
-            "gid": "1212910688545733",
+            "gid": "1212924467334910",
             "name": "Updated Parity Test Task",
             "resource_type": "task",
             "resource_subtype": "default_task"
@@ -930,16 +930,16 @@
 ```json
 {
     "data": {
-        "gid": "task_1768999414806385919",
+        "gid": "task_1769085009828927087",
         "resource_type": "task",
-        "name": "Parity Subtask 1768999405",
+        "name": "Parity Subtask 1769085002",
         "resource_subtype": "default_task",
         "assignee": null,
         "assignee_status": "",
         "completed": false,
         "completed_at": null,
-        "created_at": "2026-01-21T12:43:34.807327Z",
-        "modified_at": "2026-01-21T12:43:42.083194Z",
+        "created_at": "2026-01-22T12:30:09.830223Z",
+        "modified_at": "2026-01-22T12:30:15.661454Z",
         "due_at": null,
         "due_on": null,
         "start_at": null,
@@ -973,13 +973,13 @@
 ```json
 {
     "data": {
-        "gid": "1212910688564964",
+        "gid": "1212909861271665",
         "projects": [],
         "memberships": [],
         "resource_type": "task",
-        "created_at": "2026-01-21T12:43:35.344Z",
-        "modified_at": "2026-01-21T12:43:35.921Z",
-        "name": "Parity Subtask 1768999405",
+        "created_at": "2026-01-22T12:30:10.518Z",
+        "modified_at": "2026-01-22T12:30:11.091Z",
+        "name": "Parity Subtask 1769085002",
         "notes": "",
         "assignee": null,
         "workspace": {
@@ -1005,9 +1005,9 @@
         "liked": false,
         "custom_fields": [],
         "parent": {
-            "gid": "1212910687757690",
+            "gid": "1212924509785708",
             "resource_type": "task",
-            "name": "Dependency Task 1768999405",
+            "name": "Dependency Task 1769085002",
             "resource_subtype": "default_task"
         },
         "followers": [
@@ -1017,7 +1017,7 @@
                 "name": "Basavaprasad Nagur"
             }
         ],
-        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212898603896876/task/1212910688564964"
+        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212898603896876/task/1212909861271665"
     }
 }
 ```
@@ -1036,14 +1036,14 @@
 ```json
 {
     "data": {
-        "gid": "job_1768999423209784715",
+        "gid": "job_1769085016981194299",
         "resource_type": "job",
         "resource_subtype": "duplicate_task",
         "status": "succeeded",
         "new_task": {
-            "gid": "task_1768999423206367881",
+            "gid": "task_1769085016979358841",
             "resource_type": "task",
-            "name": "Duplicated Task 1768999405",
+            "name": "Duplicated Task 1769085002",
             "resource_subtype": "default_task"
         }
     }
@@ -1054,14 +1054,14 @@
 ```json
 {
     "data": {
-        "gid": "1212870466455803",
+        "gid": "1212909640380349",
         "resource_type": "job",
         "resource_subtype": "duplicate_task",
         "status": "in_progress",
         "new_task": {
-            "gid": "1212870466455804",
+            "gid": "1212909640380350",
             "resource_type": "task",
-            "name": "Duplicated Task 1768999405",
+            "name": "Duplicated Task 1769085002",
             "resource_subtype": "default_task"
         }
     }
@@ -1080,8 +1080,8 @@
 
 | API | Endpoint |
 |-----|----------|
-| Local | `http://localhost:8080/tasks/task_1768999405547268179/projects?limit=5` |
-| Asana | `https://app.asana.com/api/1.0/tasks/1212910688545733/projects?limit=5` |
+| Local | `http://localhost:8080/tasks/task_1769085002418498792/projects?limit=5` |
+| Asana | `https://app.asana.com/api/1.0/tasks/1212924467334910/projects?limit=5` |
 
 ### Responses
 

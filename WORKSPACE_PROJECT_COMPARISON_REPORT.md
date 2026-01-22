@@ -1,6 +1,6 @@
 # Workspace & Project API Parity Comparison Report
 
-**Generated:** Wed Jan 21 18:13:50 IST 2026
+**Generated:** Thu Jan 22 18:00:35 IST 2026
 
 | Local API | Asana API |
 |-----------|-----------|
@@ -26,12 +26,20 @@
 {
     "data": [
         {
+            "gid": "Test_Workspace_workspace",
+            "resource_type": "workspace",
+            "name": "Updated Workspace Name",
+            "is_organization": false,
+            "created_at": "2026-01-22T12:26:22.380921Z",
+            "modified_at": "2026-01-22T12:26:22.386085Z"
+        },
+        {
             "gid": "workspace_1",
             "resource_type": "workspace",
-            "name": "Default Workspace",
+            "name": "Updated Workspace Name",
             "is_organization": false,
-            "created_at": "2026-01-21T12:18:19.916923Z",
-            "modified_at": "2026-01-21T12:18:19.916923Z"
+            "created_at": "2026-01-22T12:12:16.342202Z",
+            "modified_at": "2026-01-22T12:27:12.535075Z"
         }
     ]
 }
@@ -73,10 +81,10 @@
     "data": {
         "gid": "workspace_1",
         "resource_type": "workspace",
-        "name": "Default Workspace",
+        "name": "Updated Workspace Name",
         "is_organization": false,
-        "created_at": "2026-01-21T12:18:19.916923Z",
-        "modified_at": "2026-01-21T12:18:19.916923Z"
+        "created_at": "2026-01-22T12:12:16.342202Z",
+        "modified_at": "2026-01-22T12:27:12.535075Z"
     }
 }
 ```
@@ -244,11 +252,11 @@
 ```json
 {
     "data": {
-        "gid": "Parity_Test_Project_1768999430_project",
+        "gid": "Parity_Test_Project_1769085035_project",
         "resource_type": "project",
-        "name": "Parity Test Project 1768999430",
-        "created_at": "2026-01-21T12:43:55.694010471Z",
-        "modified_at": "2026-01-21T12:43:55.694010471Z",
+        "name": "Parity Test Project 1769085035",
+        "created_at": "2026-01-22T12:30:39.004413045Z",
+        "modified_at": "2026-01-22T12:30:39.004413045Z",
         "archived": false,
         "public": false,
         "workspace": {
@@ -264,10 +272,10 @@
 ```json
 {
     "data": {
-        "gid": "1212910691520460",
+        "gid": "1212924565204459",
         "resource_type": "project",
-        "created_at": "2026-01-21T12:43:56.586Z",
-        "modified_at": "2026-01-21T12:43:56.586Z",
+        "created_at": "2026-01-22T12:30:39.745Z",
+        "modified_at": "2026-01-22T12:30:39.745Z",
         "completed": false,
         "due_date": null,
         "due_on": null,
@@ -275,7 +283,7 @@
         "current_status": null,
         "public": false,
         "privacy_setting": "private",
-        "name": "Parity Test Project 1768999430",
+        "name": "Parity Test Project 1769085035",
         "notes": "",
         "archived": false,
         "workspace": {
@@ -288,7 +296,7 @@
             "resource_type": "team",
             "name": "My workspace"
         },
-        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212910691520460",
+        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212924565204459",
         "default_view": "list",
         "default_access_level": "editor",
         "minimum_access_level_for_customization": "editor",
@@ -344,31 +352,31 @@
 {
     "data": [
         {
-            "gid": "Parity_Test_Project_1768999430_project",
+            "gid": "Parity_Test_Project_1769085035_project",
             "resource_type": "project",
-            "name": "Parity Test Project 1768999430",
-            "created_at": "2026-01-21T12:43:55.69401Z",
-            "modified_at": "2026-01-21T12:43:55.69401Z",
+            "name": "Parity Test Project 1769085035",
+            "created_at": "2026-01-22T12:30:39.004413Z",
+            "modified_at": "2026-01-22T12:30:39.004413Z",
             "archived": false,
             "public": false,
             "workspace": {
                 "gid": "workspace_1",
                 "resource_type": "workspace",
-                "name": "Default Workspace"
+                "name": "Updated Workspace Name"
             }
         },
         {
             "gid": "project_1",
             "resource_type": "project",
             "name": "Test Project",
-            "created_at": "2026-01-21T12:18:19.91919Z",
-            "modified_at": "2026-01-21T12:18:19.91919Z",
+            "created_at": "2026-01-22T12:12:16.34425Z",
+            "modified_at": "2026-01-22T12:12:16.34425Z",
             "archived": false,
             "public": true,
             "workspace": {
                 "gid": "workspace_1",
                 "resource_type": "workspace",
-                "name": "Default Workspace"
+                "name": "Updated Workspace Name"
             }
         }
     ]
@@ -385,8 +393,8 @@
             "resource_type": "project"
         },
         {
-            "gid": "1212910691520460",
-            "name": "Parity Test Project 1768999430",
+            "gid": "1212924565204459",
+            "name": "Parity Test Project 1769085035",
             "resource_type": "project"
         }
     ],
@@ -406,8 +414,8 @@
 
 | API | Endpoint |
 |-----|----------|
-| Local | `http://localhost:8080/projects/Parity_Test_Project_1768999430_project` |
-| Asana | `https://app.asana.com/api/1.0/projects/1212910691520460` |
+| Local | `http://localhost:8080/projects/Parity_Test_Project_1769085035_project` |
+| Asana | `https://app.asana.com/api/1.0/projects/1212924565204459` |
 
 ### Responses
 
@@ -415,17 +423,17 @@
 ```json
 {
     "data": {
-        "gid": "Parity_Test_Project_1768999430_project",
+        "gid": "Parity_Test_Project_1769085035_project",
         "resource_type": "project",
-        "name": "Parity Test Project 1768999430",
-        "created_at": "2026-01-21T12:43:55.69401Z",
-        "modified_at": "2026-01-21T12:43:55.69401Z",
+        "name": "Parity Test Project 1769085035",
+        "created_at": "2026-01-22T12:30:39.004413Z",
+        "modified_at": "2026-01-22T12:30:39.004413Z",
         "archived": false,
         "public": false,
         "workspace": {
             "gid": "workspace_1",
             "resource_type": "workspace",
-            "name": "Default Workspace"
+            "name": "Updated Workspace Name"
         }
     }
 }
@@ -435,12 +443,12 @@
 ```json
 {
     "data": {
-        "gid": "1212910691520460",
+        "gid": "1212924565204459",
         "archived": false,
         "color": "none",
         "completed": false,
         "completed_at": null,
-        "created_at": "2026-01-21T12:43:56.586Z",
+        "created_at": "2026-01-22T12:30:39.745Z",
         "current_status": null,
         "current_status_update": null,
         "custom_fields": [],
@@ -465,15 +473,15 @@
         ],
         "minimum_access_level_for_customization": "editor",
         "minimum_access_level_for_sharing": "editor",
-        "modified_at": "2026-01-21T12:43:58.510Z",
-        "name": "Parity Test Project 1768999430",
+        "modified_at": "2026-01-22T12:30:41.735Z",
+        "name": "Parity Test Project 1769085035",
         "notes": "",
         "owner": {
             "gid": "1212886166174455",
             "name": "Basavaprasad Nagur",
             "resource_type": "user"
         },
-        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212910691520460",
+        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212924565204459",
         "privacy_setting": "private",
         "public": false,
         "resource_type": "project",
@@ -504,8 +512,8 @@
 
 | API | Endpoint |
 |-----|----------|
-| Local | `http://localhost:8080/projects/Parity_Test_Project_1768999430_project` |
-| Asana | `https://app.asana.com/api/1.0/projects/1212910691520460` |
+| Local | `http://localhost:8080/projects/Parity_Test_Project_1769085035_project` |
+| Asana | `https://app.asana.com/api/1.0/projects/1212924565204459` |
 
 ### Responses
 
@@ -513,17 +521,17 @@
 ```json
 {
     "data": {
-        "gid": "Parity_Test_Project_1768999430_project",
+        "gid": "Parity_Test_Project_1769085035_project",
         "resource_type": "project",
         "name": "Updated Project Name",
-        "created_at": "2026-01-21T12:43:55.69401Z",
-        "modified_at": "2026-01-21T12:44:03.57987Z",
+        "created_at": "2026-01-22T12:30:39.004413Z",
+        "modified_at": "2026-01-22T12:30:43.462038Z",
         "archived": false,
         "public": false,
         "workspace": {
             "gid": "workspace_1",
             "resource_type": "workspace",
-            "name": "Default Workspace"
+            "name": "Updated Workspace Name"
         }
     }
 }
@@ -533,10 +541,10 @@
 ```json
 {
     "data": {
-        "gid": "1212910691520460",
+        "gid": "1212924565204459",
         "resource_type": "project",
-        "created_at": "2026-01-21T12:43:56.586Z",
-        "modified_at": "2026-01-21T12:43:58.510Z",
+        "created_at": "2026-01-22T12:30:39.745Z",
+        "modified_at": "2026-01-22T12:30:41.735Z",
         "due_date": null,
         "due_on": null,
         "current_status_update": null,
@@ -551,7 +559,7 @@
             "resource_type": "workspace",
             "name": "My workspace"
         },
-        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212910691520460",
+        "permalink_url": "https://app.asana.com/1/1212886166174467/project/1212924565204459",
         "default_view": "list",
         "default_access_level": "editor",
         "minimum_access_level_for_customization": "editor",
@@ -646,8 +654,8 @@
 
 | API | Endpoint |
 |-----|----------|
-| Local | `http://localhost:8080/projects/Parity_Test_Project_1768999430_project/sections` |
-| Asana | `https://app.asana.com/api/1.0/projects/1212910691520460/sections` |
+| Local | `http://localhost:8080/projects/Parity_Test_Project_1769085035_project/sections` |
+| Asana | `https://app.asana.com/api/1.0/projects/1212924565204459/sections` |
 
 ### Responses
 
@@ -655,9 +663,9 @@
 ```json
 {
     "data": {
-        "gid": "Test_Section_1768999430_section_Parity_Test_Project_1768999430_project",
+        "gid": "Test_Section_1769085035_section_Parity_Test_Project_1769085035_project",
         "resource_type": "section",
-        "name": "Test Section 1768999430"
+        "name": "Test Section 1769085035"
     }
 }
 ```
@@ -666,12 +674,12 @@
 ```json
 {
     "data": {
-        "gid": "1212910690722132",
+        "gid": "1212909640324774",
         "resource_type": "section",
-        "created_at": "2026-01-21T12:44:06.875Z",
-        "name": "Test Section 1768999430",
+        "created_at": "2026-01-22T12:30:45.946Z",
+        "name": "Test Section 1769085035",
         "project": {
-            "gid": "1212910691520460",
+            "gid": "1212924565204459",
             "resource_type": "project",
             "name": "Updated Project Name"
         }
@@ -691,8 +699,8 @@
 
 | API | Endpoint |
 |-----|----------|
-| Local | `http://localhost:8080/projects/Parity_Test_Project_1768999430_project/sections` |
-| Asana | `https://app.asana.com/api/1.0/projects/1212910691520460/sections` |
+| Local | `http://localhost:8080/projects/Parity_Test_Project_1769085035_project/sections` |
+| Asana | `https://app.asana.com/api/1.0/projects/1212924565204459/sections` |
 
 ### Responses
 
@@ -701,9 +709,9 @@
 {
     "data": [
         {
-            "gid": "Test_Section_1768999430_section_Parity_Test_Project_1768999430_project",
+            "gid": "Test_Section_1769085035_section_Parity_Test_Project_1769085035_project",
             "resource_type": "section",
-            "name": "Test Section 1768999430"
+            "name": "Test Section 1769085035"
         }
     ],
     "next_page": null
@@ -715,13 +723,13 @@
 {
     "data": [
         {
-            "gid": "1212910691520488",
+            "gid": "1212924565204487",
             "name": "Untitled section",
             "resource_type": "section"
         },
         {
-            "gid": "1212910690722132",
-            "name": "Test Section 1768999430",
+            "gid": "1212909640324774",
+            "name": "Test Section 1769085035",
             "resource_type": "section"
         }
     ],
@@ -741,8 +749,8 @@
 
 | API | Endpoint |
 |-----|----------|
-| Local | `http://localhost:8080/projects/Parity_Test_Project_1768999430_project` |
-| Asana | `https://app.asana.com/api/1.0/projects/1212910691520460` |
+| Local | `http://localhost:8080/projects/Parity_Test_Project_1769085035_project` |
+| Asana | `https://app.asana.com/api/1.0/projects/1212924565204459` |
 
 ### Responses
 
